@@ -1,0 +1,6 @@
+Flask>=3,<4
+cryptography>=42
+qrcode[pil]>=7.4
+pymongo[srv]>=4.8
+python-dotenv>=1
+gunicorn>=22
